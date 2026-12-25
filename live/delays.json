@@ -1,21 +1,21 @@
 {
- "updated": 1798144775,
+ "updated": 1798159738,
  "source": "JR西日本 列車走行位置 (https://www.train-guide.westjr.co.jp/)",
  "delays": [
   {
    "lineId": "o_jrkk",
-   "min": 1,
-   "trains": 26
+   "min": 4,
+   "trains": 60
   },
   {
    "lineId": "o_loop",
    "min": 1,
-   "trains": 12
+   "trains": 24
   },
   {
    "lineId": "o_tozai",
-   "min": 1,
-   "trains": 12
+   "min": 5,
+   "trains": 16
   }
  ]
 }
